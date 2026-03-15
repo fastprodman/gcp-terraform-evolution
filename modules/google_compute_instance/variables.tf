@@ -5,3 +5,7 @@ variable "network_name" {
 variable "vm_name" {
   type = string
 }
+
+variable "vm_ip_address" {
+  type = string
+}
